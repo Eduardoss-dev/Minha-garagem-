@@ -1,0 +1,5 @@
+let installPrompt; const installButton=document.getElementById('installApp'), installHelp=document.getElementById('installHelp');
+if(!matchMedia('(display-mode: standalone)').matches && !navigator.standalone){installButton.hidden=false;}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;});
+installButton.addEventListener('click',async()=>{if(installPrompt){await installPrompt.prompt();const result=await installPrompt.userChoice;installPrompt=null;if(result.outcome==='accepted')installButton.hidden=true;}else{installHelp.hidden=false;installHelp.textContent=location.protocol==='file:'?'Publique esta pasta em HTTPS para instalar o aplicativo.':'No menu do navegador, escolha Instalar aplicativo ou Adicionar à tela inicial.';}});
+window.addEventListener('appinstalled',()=>{installButton.hidden=true;installHelp.hidden=true;});
