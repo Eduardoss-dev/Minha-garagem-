@@ -10,7 +10,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css?v=4"></head>
 <body>
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -18,8 +18,8 @@
 
 <header>
 <button id="installApp" type="button" hidden>Instalar aplicativo</button><p id="installHelp" class="muted" hidden></p>
-  <h1>Minha Garagem</h1>
-  <p class="muted" id="sub">Minha moto</p><button id="garageBtn">Minha garagem / adicionar moto</button><button id="extraBtn">Viagens, entregas e finanças</button><div id="garage" hidden></div><div id="extras" hidden></div>
+  <div class="brand"><span class="brand-icon">🏍</span><div><h1>Minha Garagem</h1><p class="muted">Seu caminho, sob controle.</p></div><span class="version">4.0</span></div>
+  <p class="muted" id="sub">Minha moto</p><div class="shortcuts"><button id="garageBtn"><span>▣</span>Minha garagem</button><button id="extraBtn"><span>↗</span>Viagens e finanças</button></div><div id="garage" hidden></div><div id="extras" hidden></div>
 </header>
 <main class="col">
   <p class="erro" id="aviso" role="status" hidden></p>
@@ -37,5 +37,5 @@
 
 
 
-<script src="install.js"></script><script src="script.js"></script></body>
+<script src="install.js"></script><script src="script.js?v=4"></script></body>
 </html>
