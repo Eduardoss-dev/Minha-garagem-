@@ -1,0 +1,405 @@
+[
+  {
+    "modelo": "Honda NXR Bros 150",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": [],
+    "fotoCatalogo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Honda_Bros_150.jpg",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Honda_Bros_150.jpg",
+      "autor": "Lmportella",
+      "licenca": "CC BY-SA 4.0",
+      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "modelo": "Honda NXR Bros 160",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": [
+      {
+        "ano": 2026,
+        "fonte": "https://www.honda.com.br/motos/adventure/trail/nxr-160-bros",
+        "tanque": 12,
+        "detalhes": {
+          "Óleo na troca": "1,0 L",
+          "Óleo total": "1,2 L",
+          "Motor": "162,7 cc",
+          "Marchas": "5",
+          "Pneu dianteiro": "90/90-19",
+          "Pneu traseiro": "110/90-17"
+        }
+      },
+      {
+        "ano": 2025,
+        "fonte": "https://saladeimprensa.honda.com.br/releases/honda-nxr-160-bros-2025-renovada-no-design-com-aperfeicoamentos-tecnicos-e-inedita-versao",
+        "detalhes": {
+          "Primeira revisão": "1.000 km ou 6 meses"
+        },
+        "manut": [
+          {
+            "id": "custom3",
+            "km": 6000,
+            "dias": 182,
+            "dica": "Após a primeira revisão; 6 meses ou 6.000 km."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "modelo": "Honda CG 125",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda CG 150",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda CG 160",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": [
+      {
+        "ano": 2025,
+        "fonte": "https://saladeimprensa.honda.com.br/releases/honda-cg-160-2025-nova-geracao-da-motocicleta-preferida-dos-brasileiros-traz-importantes",
+        "tanque": 14
+      }
+    ]
+  },
+  {
+    "modelo": "Honda Sahara 300",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": [
+      {
+        "ano": 2027,
+        "fonte": "https://www.honda.com.br/motos/adventure/trail/sahara-300",
+        "tanque": 13.8,
+        "reserva": 2.6,
+        "detalhes": {
+          "Óleo na troca": "1,5 L",
+          "Óleo total": "2,0 L",
+          "Motor": "293,5 cc",
+          "Marchas": "6",
+          "Pneu dianteiro": "90/90-21",
+          "Pneu traseiro": "120/80-18",
+          "Bateria": "12 V / 5 Ah"
+        }
+      }
+    ]
+  },
+  {
+    "modelo": "Honda XRE 190",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda XRE 300",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda CB 300F",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda CB 500X",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda NX 500",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda CB 650R",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda PCX",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda Biz 125",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Honda Tornado 300",
+    "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Lander 250",
+    "manual": null,
+    "fichas": [
+      {
+        "ano": 2025,
+        "fonte": "https://www.yamaha-motor.com.br/product/manual-do-proprietario-xtz-250-lander-2025-159626",
+        "detalhes": {
+          "Referência do manual": "B3GF8199W3"
+        }
+      }
+    ],
+    "fotoCatalogo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/XTZlander250.JPG",
+      "fonte": "https://commons.wikimedia.org/wiki/File:XTZlander250.JPG",
+      "autor": "Onjacktallcuca",
+      "licenca": "Domínio público",
+      "licencaUrl": "https://commons.wikimedia.org/wiki/File:XTZlander250.JPG"
+    }
+  },
+  {
+    "modelo": "Yamaha Ténéré 250",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Ténéré 660",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Ténéré 700",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha YZF-R3",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha R15",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha R6",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha R1",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha MT-03",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha MT-07",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha MT-09",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Fazer 250",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha FZ25",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha FZ15",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Factor 150",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha Crosser 150",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha NMax",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Yamaha XMax",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Ninja 300",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Ninja 400",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Ninja 500",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Ninja 650",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Z400",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Z650",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Z900",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Versys 300",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Kawasaki Versys 650",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "BMW G 310 GS",
+    "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
+    "fichas": []
+  },
+  {
+    "modelo": "BMW F 800 GS",
+    "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
+    "fichas": []
+  },
+  {
+    "modelo": "BMW F 900 GS",
+    "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
+    "fichas": []
+  },
+  {
+    "modelo": "BMW R 1250 GS",
+    "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
+    "fichas": []
+  },
+  {
+    "modelo": "BMW R 1300 GS",
+    "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
+    "fichas": []
+  },
+  {
+    "modelo": "Royal Enfield Himalayan 411",
+    "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
+    "fichas": []
+  },
+  {
+    "modelo": "Royal Enfield Himalayan 450",
+    "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
+    "fichas": []
+  },
+  {
+    "modelo": "Royal Enfield Meteor 350",
+    "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
+    "fichas": []
+  },
+  {
+    "modelo": "Royal Enfield Hunter 350",
+    "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
+    "fichas": []
+  },
+  {
+    "modelo": "Royal Enfield Interceptor 650",
+    "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
+    "fichas": []
+  },
+  {
+    "modelo": "Suzuki V-Strom 650",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Suzuki V-Strom 800",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Suzuki V-Strom 1050",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Triumph Tiger 660",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Triumph Tiger 900",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Triumph Tiger 1200",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Triumph Speed 400",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Bajaj Dominar 160",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Bajaj Dominar 200",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Bajaj Dominar 400",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Dafra NH 190",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "Dafra NH 300",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "KTM Duke 390",
+    "manual": null,
+    "fichas": []
+  },
+  {
+    "modelo": "KTM 390 Adventure",
+    "manual": null,
+    "fichas": []
+  }
+]
