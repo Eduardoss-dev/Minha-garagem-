@@ -1,0 +1,15 @@
+Minha Garagem v6
+================
+Como usar
+- Suba esta pasta inteira para um site com HTTPS (GitHub Pages, por exemplo) e abra no celular.
+- No Chrome (Android): menu > Instalar app. No Safari (iPhone): Compartilhar > Adicionar a Tela de Inicio.
+- Para testar no computador: python3 -m http.server e abra http://localhost:8000
+
+Dados
+- Tudo fica no aparelho (localStorage). Nada e enviado para servidor.
+- Os dados da versao 5 sao migrados sozinhos na primeira abertura; as chaves antigas nao sao apagadas.
+- Mais > Copia de seguranca exporta/importa um arquivo .json (copias antigas "minha-bros" tambem funcionam).
+
+Tanque
+- O nivel e simulado: abastecimento cheio calibra o tanque, ajuste manual define o nivel, e o km consome o combustivel.
+- A reserva da Bros (3 L) e uma estimativa editavel em Mais > Moto.
