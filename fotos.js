@@ -6,7 +6,8 @@ const PREFIXO = "garagem:fotocat:", TENTAR_DEPOIS = 6 * 3600e3, MAX = 720, ESPER
 
 const norm = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 const slug = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-const ler = k => { try { return JSON.parse(localStorage.getItem(PREFIXO + k)); } catch (e) { return null; } };
+const locais = {"honda-nxr-bros-160": "imagens/honda/bros160.webp", "honda-cg-125": "imagens/honda/cg125.jpg", "honda-cg-150": "imagens/honda/cg150.jpg", "honda-cg-160": "imagens/honda/cg160.jpg", "honda-sahara-300": "imagens/honda/sahara300.webp", "yamaha-tenere-250": "imagens/yamaha/tenere250.webp"};
+const ler = k => { if (locais[k]) return {u: locais[k], remoto: false, local: true}; try { return JSON.parse(localStorage.getItem(PREFIXO + k)); } catch (e) { return null; } };
 const gravar = (k, v) => { try { localStorage.setItem(PREFIXO + k, JSON.stringify(v)); return true; } catch (e) { return false; } };
 
 /* uma página só vale se tiver o mesmo modelo: evita mostrar a CG 150 como se fosse a CG 160 */
@@ -50,7 +51,7 @@ async function baixarImagem(url) {
   } catch (e) { return null; }
 }
 
-const figura = e => '<img src="' + esc(e.u) + '" alt="" loading="lazy">' + '<figcaption>Foto: ' + (e.autor ?
+const figura = e => e.local ? '<img src="' + esc(e.u) + '" alt="" loading="lazy"><figcaption>Foto fornecida pelo usuário</figcaption>' : '<img src="' + esc(e.u) + '" alt="" loading="lazy">' + '<figcaption>Foto: ' + (e.autor ?
   '<a href="' + esc(e.pg) + '" target="_blank" rel="noopener">' + esc(e.autor) + '</a>, <a href="' + esc(e.licencaUrl || e.pg) + '" target="_blank" rel="noopener">' + esc(e.licenca || "licença") + "</a>" :
   '<a href="' + esc(e.pg) + '" target="_blank" rel="noopener">Wikipédia</a>, veja autor e licença na página') + "</figcaption>";
 
@@ -76,6 +77,7 @@ G.fotoModelo = {
     modelo = String(modelo || "").trim();
     if (modelo.length < 3) return Promise.resolve(null);
     const k = slug(modelo), e = ler(k);
+    if (e && e.local) return Promise.resolve(e);
     if (e && e.u && !e.remoto && !forcar) return Promise.resolve(e);
     if (e && !e.u && !forcar && Date.now() - e.ts < TENTAR_DEPOIS) return Promise.resolve(null);
     if (e && e.u && e.remoto && !forcar && melhorados[k]) return Promise.resolve(e);

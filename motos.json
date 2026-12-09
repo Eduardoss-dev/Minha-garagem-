@@ -62,6 +62,10 @@
         "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 162,7 cc",
         "Câmbio": "5 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/bros160.webp",
+      "local": true
     }
   },
   {
@@ -77,6 +81,10 @@
       },
       "tanque": 14.6,
       "obs": "Dados da CG 125 Fan. Modelos mais antigos podem ter 4 marchas."
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cg125.jpg",
+      "local": true
     }
   },
   {
@@ -90,6 +98,10 @@
         "Câmbio": "5 marchas",
         "Potência": "14,2 cv (gasolina) a 8.500 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cg150.jpg",
+      "local": true
     }
   },
   {
@@ -111,6 +123,10 @@
         "Câmbio": "5 marchas"
       },
       "obs": "A geração anterior da CG 160 tinha tanque maior, de cerca de 16 L. Confira na sua."
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cg160.jpg",
+      "local": true
     }
   },
   {
@@ -142,6 +158,10 @@
         "Câmbio": "6 marchas",
         "Potência": "24,8 cv (gasolina) a 7.500 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/sahara300.webp",
+      "local": true
     }
   },
   {
@@ -310,6 +330,10 @@
       "detalhes": {
         "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 249 cc"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/tenere250.webp",
+      "local": true
     }
   },
   {
