@@ -226,7 +226,6 @@ G.formGanhos = function () {
 };
 
 /* ---------- moto e garagem ---------- */
-const PADRAO_MOTO = { "Honda NXR Bros 150": { tanque: 12, reserva: 3 } };
 G.garagem = function () {
   const ativa = S.db.ativa;
   G.folha(cabecalho("Minha garagem", S.db.motos.length + (S.db.motos.length === 1 ? " motocicleta" : " motocicletas")) + '<div class="lista garagem">' + S.db.motos.map(m => {
@@ -254,10 +253,15 @@ G.formMoto = function (m) {
     botoes(novo ? "Cadastrar moto" : "Salvar alterações") + "</form>", { rotulo: novo ? "Nova motocicleta" : "Editar motocicleta", foco: !novo });
   const norm = x => x.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const preencher = nome => {
-    const f = G.fichaDe({ modelo: nome, ano: lerKm($("#f-ano").value) }), p = PADRAO_MOTO[nome] || {};
-    if (!$("#f-tanque").value && (f && f.tanque || p.tanque)) $("#f-tanque").value = String((f && f.tanque) || p.tanque).replace(".", ",");
-    if (!$("#f-reserva").value && (f && f.reserva || p.reserva)) $("#f-reserva").value = String((f && f.reserva) || p.reserva).replace(".", ",");
+    const d = G.dadosModelo({ modelo: nome, ano: lerKm($("#f-ano").value) }), dica = $("#dica-moto");
+    if (d.tanque) {
+      if (!$("#f-tanque").value) $("#f-tanque").value = String(d.tanque).replace(".", ",");
+      if (!$("#f-reserva").value) $("#f-reserva").value = String(d.reserva || G.reservaEstimada(d.tanque)).replace(".", ",");
+      dica.textContent = d.reservaEst ? "Tanque do catálogo. A reserva é uma estimativa para este modelo: ajuste quando souber." : "Tanque e reserva do catálogo. Confira na sua moto.";
+    }
     $("#foto-previa").innerHTML = arteFoto();
+    if (nome.length > 2) G.fotoModelo.buscar(nome);
+    return d;
   };
   if (novo) {
     const lista = () => {
@@ -266,7 +270,7 @@ G.formMoto = function (m) {
       $("#modelos").innerHTML = r.map(x => '<button type="button" class="modelo-op" data-modelo="' + esc(x) + '">' + esc(x) + "</button>").join("") || '<p class="muted">Não achou? Digite o modelo no campo abaixo.</p>';
     };
     $("#f-marca").onchange = lista; $("#f-busca").oninput = lista; lista();
-    $("#modelos").onclick = e => { const b = e.target.closest("[data-modelo]"); if (!b) return; $("#f-modelo").value = b.dataset.modelo; $("#modelos").innerHTML = '<p class="muted">' + esc(b.dataset.modelo) + " escolhido.</p>"; preencher(b.dataset.modelo); };
+    $("#modelos").onclick = e => { const b = e.target.closest("[data-modelo]"); if (!b) return; $("#f-modelo").value = b.dataset.modelo; const d = preencher(b.dataset.modelo), r = G.resumoModelo(d); $("#modelos").innerHTML = '<p class="muted">' + esc(b.dataset.modelo) + " escolhido." + (r ? " " + esc(r.charAt(0).toUpperCase() + r.slice(1)) + "." : "") + "</p>"; };
   }
   $("#f-modelo").onchange = () => preencher($("#f-modelo").value.trim());
   $("#rm-foto").onclick = () => { foto = null; $("#foto-previa").innerHTML = arteFoto(); };
@@ -289,6 +293,7 @@ G.formMoto = function (m) {
     if (foto !== undefined && !S.setFoto(alvo.id, foto)) G.toast("A foto não coube na memória do navegador. Tente uma menor.");
     S.salvar(); G.fechar(); U.aba = "inicio"; G.render(); scrollTo(0, 0);
     G.toast(novo ? "Moto cadastrada." : "Moto atualizada.");
+    G.fotosGaragem();
   });
 };
 
@@ -324,6 +329,8 @@ G.acoes = {
   novoDoc: () => G.formDoc(), abrirDoc: b => G.formDoc(S.dados().docs.find(x => x.id === b.dataset.id)), apagarDoc: b => G.apagar("docs", b.dataset.id, "Documento apagado."),
   viagem: () => G.formViagem(), ganhos: () => G.formGanhos(), apagarGanho: b => { G.apagar("ganhos", b.dataset.id, "Registro apagado."); },
   maisAbast: () => { U.mostrar += 30; G.render(); },
+  aplicarCatalogo: b => { const m = S.db.motos.find(x => x.id === b.dataset.id), d = G.dadosModelo(m); if (!d.tanque) return;
+    S.editarMoto(m.id, { ...m, tanque: m.tanque || d.tanque, reserva: m.reserva || d.reserva || G.reservaEstimada(m.tanque || d.tanque) }); gravar(); pronto("Tanque e reserva atualizados."); },
   garagem: () => G.garagem(), novaMoto: () => G.formMoto(), editarMoto: b => G.formMoto(S.db.motos.find(x => x.id === b.dataset.id)),
   abrirMoto: b => { S.trocar(b.dataset.id); U.aba = "inicio"; U.visto = {}; G.fechar(); G.render(); scrollTo(0, 0); },
   excluirMoto: b => { const m = S.db.motos.find(x => x.id === b.dataset.id); G.confirmar({ titulo: "Excluir " + m.modelo + "?", texto: "Todos os abastecimentos, serviços e documentos dessa moto serão apagados. Salve uma cópia antes se quiser guardar.", ok: "Excluir moto", perigo: true, fn: () => { S.apagarMoto(m.id); U.visto = {}; G.fechar(); G.render(); G.toast("Moto excluída."); } }); },

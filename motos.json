@@ -9,6 +9,17 @@
       "autor": "Lmportella",
       "licenca": "CC BY-SA 4.0",
       "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 12,
+      "reserva": 3,
+      "reservaEst": true,
+      "obs": "Versões flex (Mix) a partir de 2009.",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,2 cc",
+        "Câmbio": "5 marchas"
+      }
     }
   },
   {
@@ -43,17 +54,43 @@
           }
         ]
       }
-    ]
+    ],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 12,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 162,7 cc",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Honda CG 125",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 124,7 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "9,2 cv a 7.500 rpm"
+      },
+      "tanque": 14.6,
+      "obs": "Dados da CG 125 Fan. Modelos mais antigos podem ter 4 marchas."
+    }
   },
   {
     "modelo": "Honda CG 150",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,2 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "14,2 cv (gasolina) a 8.500 rpm"
+      }
+    }
   },
   {
     "modelo": "Honda CG 160",
@@ -64,7 +101,17 @@
         "fonte": "https://saladeimprensa.honda.com.br/releases/honda-cg-160-2025-nova-geracao-da-motocicleta-preferida-dos-brasileiros-traz-importantes",
         "tanque": 14
       }
-    ]
+    ],
+    "ficha": {
+      "categoria": "Street",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 162,7 cc",
+        "Potência": "cerca de 15 cv (gasolina)",
+        "Câmbio": "5 marchas"
+      },
+      "obs": "A geração anterior da CG 160 tinha tanque maior, de cerca de 16 L. Confira na sua."
+    }
   },
   {
     "modelo": "Honda Sahara 300",
@@ -85,52 +132,145 @@
           "Bateria": "12 V / 5 Ah"
         }
       }
-    ]
+    ],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 13.8,
+      "reserva": 2.6,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 293,5 cc",
+        "Câmbio": "6 marchas",
+        "Potência": "24,8 cv (gasolina) a 7.500 rpm"
+      }
+    }
   },
   {
     "modelo": "Honda XRE 190",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 184,4 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "15,9 cv (gasolina) a 8.000 rpm"
+      },
+      "tanque": 12
+    }
   },
   {
     "modelo": "Honda XRE 300",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 13.8,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 291,6 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "cerca de 25 cv a 7.500 rpm"
+      }
+    }
   },
   {
     "modelo": "Honda CB 300F",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar e óleo, 293,5 cc",
+        "Câmbio": "6 marchas",
+        "Potência": "24,5 cv (gasolina) a 7.500 rpm"
+      },
+      "tanque": 14.1
+    }
   },
   {
     "modelo": "Honda CB 500X",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 17.5,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 471 cc",
+        "Potência": "47 cv a 8.600 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Honda NX 500",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 17.5,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 471 cc",
+        "Potência": "47 cv a 8.600 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Honda CB 650R",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 15.4,
+      "detalhes": {
+        "Motor": "4 cilindros em linha, 4 tempos, arrefecido a líquido, 649 cc",
+        "Potência": "95 cv a 12.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Honda PCX",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Scooter",
+      "tanque": 8.1,
+      "obs": "O PCX 150 anterior tinha tanque de 8 L.",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 156,9 cc",
+        "Potência": "16 cv a 8.500 rpm",
+        "Câmbio": "CVT automático"
+      }
+    }
   },
   {
     "modelo": "Honda Biz 125",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Motoneta",
+      "tanque": 5,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 123,9 cc",
+        "Câmbio": "4 marchas, semiautomático",
+        "Potência": "9,5 cv a 7.500 rpm"
+      }
+    }
   },
   {
     "modelo": "Honda Tornado 300",
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 293,5 cc",
+        "Potência": "24,3 cv (gasolina) a 7.500 rpm",
+        "Câmbio": "6 marchas"
+      },
+      "tanque": 13.8,
+      "reserva": 3.7
+    }
   },
   {
     "modelo": "Yamaha Lander 250",
@@ -150,256 +290,690 @@
       "autor": "Onjacktallcuca",
       "licenca": "Domínio público",
       "licencaUrl": "https://commons.wikimedia.org/wiki/File:XTZlander250.JPG"
+    },
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 16,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 249 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "cerca de 21 cv a 7.500 rpm"
+      }
     }
   },
   {
     "modelo": "Yamaha Ténéré 250",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 249 cc"
+      }
+    }
   },
   {
     "modelo": "Yamaha Ténéré 660",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 23,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 660 cc",
+        "Potência": "48 cv a 6.000 rpm",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha Ténéré 700",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 16,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 689 cc",
+        "Potência": "73 cv a 9.000 rpm",
+        "Torque": "6,9 kgf·m a 6.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha YZF-R3",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 321 cc",
+        "Potência": "42 cv a 10.750 rpm",
+        "Torque": "3,0 kgf·m a 9.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha R15",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 11,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 155 cc",
+        "Potência": "18,4 cv a 10.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha R6",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "4 cilindros em linha, 4 tempos, arrefecido a líquido, 599 cc",
+        "Potência": "118 cv a 14.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha R1",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "4 cilindros em linha (crossplane), arrefecido a líquido, 998 cc",
+        "Potência": "200 cv a 13.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha MT-03",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 321 cc",
+        "Potência": "42 cv a 10.750 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha MT-07",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 689 cc",
+        "Potência": "73 cv a 8.750 rpm",
+        "Torque": "6,9 kgf·m a 6.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha MT-09",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Tricilíndrico, 4 tempos, arrefecido a líquido, 890 cc",
+        "Potência": "119 cv a 10.000 rpm",
+        "Torque": "9,5 kgf·m a 7.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha Fazer 250",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street",
+      "tanque": 19.2,
+      "obs": "Vale para a Fazer 250 até 2017. A partir de 2018 a Fazer FZ25 tem tanque de 14 L.",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 249,3 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "cerca de 21 cv a 8.000 rpm"
+      }
+    }
   },
   {
     "modelo": "Yamaha FZ25",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar e óleo, 249 cc",
+        "Potência": "20,9 cv a 8.000 rpm",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha FZ15",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,3 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "cerca de 12 cv a 7.500 rpm"
+      }
+    }
   },
   {
     "modelo": "Yamaha Factor 150",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,3 cc",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Yamaha Crosser 150",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,3 cc",
+        "Câmbio": "5 marchas",
+        "Potência": "cerca de 12 cv"
+      },
+      "tanque": 12.4
+    }
   },
   {
     "modelo": "Yamaha NMax",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Scooter",
+      "tanque": 7.1,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 155 cc",
+        "Potência": "15,4 cv a 8.000 rpm",
+        "Câmbio": "CVT automático"
+      }
+    }
   },
   {
     "modelo": "Yamaha XMax",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Scooter",
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 249 cc",
+        "Câmbio": "CVT automático",
+        "Potência": "22,8 cv"
+      },
+      "tanque": 13.2
+    }
   },
   {
     "modelo": "Kawasaki Ninja 300",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 296 cc",
+        "Potência": "39 cv a 11.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Ninja 400",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 399 cc",
+        "Potência": "45 cv a 10.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Ninja 500",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 451 cc",
+        "Potência": "45 cv a 9.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Ninja 650",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Esportiva",
+      "tanque": 15,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 649 cc",
+        "Potência": "68 cv a 8.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Z400",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 14,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 399 cc",
+        "Potência": "45 cv a 10.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Z650",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 15,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 649 cc",
+        "Potência": "68 cv a 8.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Z900",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "4 cilindros em linha, 4 tempos, arrefecido a líquido, 948 cc",
+        "Potência": "125 cv a 9.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Versys 300",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 296 cc",
+        "Potência": "39 cv a 11.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Kawasaki Versys 650",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 21,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 649 cc",
+        "Potência": "69 cv a 8.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "BMW G 310 GS",
     "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 11,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 313 cc",
+        "Potência": "34 cv a 9.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "BMW F 800 GS",
     "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 16,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 798 cc",
+        "Potência": "85 cv a 7.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "BMW F 900 GS",
     "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 23,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 895 cc",
+        "Potência": "105 cv a 8.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "BMW R 1250 GS",
     "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "Boxer de 2 cilindros, arrefecido a ar e líquido, 1.254 cc",
+        "Potência": "136 cv a 7.750 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "BMW R 1300 GS",
     "manual": "https://www.bmw-motorrad.com.br/pt/service/manuals/service-overview.html",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 19,
+      "detalhes": {
+        "Motor": "Boxer de 2 cilindros, arrefecido a líquido, 1.300 cc",
+        "Potência": "145 cv a 7.750 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Royal Enfield Himalayan 411",
     "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 15,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 411 cc",
+        "Potência": "24,3 cv a 6.500 rpm",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Royal Enfield Himalayan 450",
     "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 17,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 452 cc",
+        "Potência": "40 cv a 8.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Royal Enfield Meteor 350",
     "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Custom",
+      "tanque": 15,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar e óleo, 349 cc",
+        "Potência": "20,2 cv a 6.100 rpm",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Royal Enfield Hunter 350",
     "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Retrô",
+      "tanque": 13,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar e óleo, 349 cc",
+        "Potência": "20,2 cv a 6.100 rpm",
+        "Câmbio": "5 marchas"
+      }
+    }
   },
   {
     "modelo": "Royal Enfield Interceptor 650",
     "manual": "https://royalenfield.com.br/servicos/manuais-do-proprietario",
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Retrô",
+      "tanque": 13.7,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a ar e óleo, 648 cc",
+        "Potência": "47 cv a 7.250 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Suzuki V-Strom 650",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "V2, 4 tempos, arrefecido a líquido, 645 cc",
+        "Potência": "71 cv a 8.800 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Suzuki V-Strom 800",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "Bicilíndrico em linha, 4 tempos, arrefecido a líquido, 776 cc",
+        "Potência": "84 cv a 8.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Suzuki V-Strom 1050",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "V2, 4 tempos, arrefecido a líquido, 1.037 cc",
+        "Potência": "106 cv a 8.500 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Triumph Tiger 660",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 17.2,
+      "detalhes": {
+        "Motor": "Tricilíndrico, 4 tempos, arrefecido a líquido, 660 cc",
+        "Potência": "81 cv a 10.250 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Triumph Tiger 900",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "Tricilíndrico, 4 tempos, arrefecido a líquido, 888 cc",
+        "Potência": "107 cv a 8.750 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Triumph Tiger 1200",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Big trail",
+      "tanque": 20,
+      "detalhes": {
+        "Motor": "Tricilíndrico, 4 tempos, arrefecido a líquido, 1.160 cc",
+        "Potência": "150 cv a 9.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Triumph Speed 400",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 13,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 398 cc",
+        "Potência": "40 cv a 8.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Bajaj Dominar 160",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street"
+    }
   },
   {
     "modelo": "Bajaj Dominar 200",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street"
+    }
   },
   {
     "modelo": "Bajaj Dominar 400",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Street",
+      "tanque": 13,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 373 cc",
+        "Potência": "40 cv a 8.800 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "Dafra NH 190",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked"
+    }
   },
   {
     "modelo": "Dafra NH 300",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked"
+    }
   },
   {
     "modelo": "KTM Duke 390",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Naked",
+      "tanque": 13.4,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 399 cc",
+        "Potência": "45 cv a 9.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   },
   {
     "modelo": "KTM 390 Adventure",
     "manual": null,
-    "fichas": []
+    "fichas": [],
+    "ficha": {
+      "categoria": "Trail",
+      "tanque": 14.5,
+      "detalhes": {
+        "Motor": "Monocilíndrico, 4 tempos, arrefecido a líquido, 399 cc",
+        "Potência": "45 cv a 9.000 rpm",
+        "Câmbio": "6 marchas"
+      }
+    }
   }
 ]

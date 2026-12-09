@@ -62,6 +62,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && S.
   S.carregar(); aplicarTema();
   try { const r = await fetch("motos.json"); if (r.ok) G.setCatalogo(await r.json()); } catch (e) {}
   G.render();
+  G.fotosGaragem();
   const atalho = new URLSearchParams(location.search).get("acao");
   if (S.moto() && G.acoes[atalho] && (atalho === "abastecer" || atalho === "km")) { history.replaceState(null, "", location.pathname); G.acoes[atalho](); }
   if (S.falhou) G.toast("Este navegador não está guardando os dados. Salve cópias em Mais.", null, 9000);

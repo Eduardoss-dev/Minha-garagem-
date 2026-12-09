@@ -1,6 +1,6 @@
 /* Service worker: o app abre sem internet. Com internet, busca a versão mais nova primeiro. */
-const V = "minha-garagem-v60";
-const ARQUIVOS = ["./", "index.html", "style.css?v=60", "core.js?v=60", "store.js?v=60", "ui.js?v=60", "telas.js?v=60", "forms.js?v=60", "main.js?v=60",
+const V = "minha-garagem-v61";
+const ARQUIVOS = ["./", "index.html", "style.css?v=61", "core.js?v=61", "store.js?v=61", "ui.js?v=61", "fotos.js?v=61", "telas.js?v=61", "forms.js?v=61", "main.js?v=61",
   "motos.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));

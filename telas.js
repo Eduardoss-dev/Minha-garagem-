@@ -9,11 +9,27 @@ G.catalogo = () => catalogo;
 G.marcas = ["Honda", "Yamaha", "Kawasaki", "BMW", "Royal Enfield", "Suzuki", "Triumph", "Bajaj", "Dafra", "KTM"];
 const entrada = m => catalogo.find(x => x.modelo === m.modelo);
 G.fichaDe = m => { const e = entrada(m); return e && (e.fichas || []).find(f => f.ano === Number(m.ano)); };
+/* dados técnicos do modelo: a ficha do ano vale mais que a ficha geral do modelo */
+G.reservaEstimada = t => Math.min(4, Math.max(1.5, Math.round(Number(t) * 0.2 * 2) / 2));
+G.dadosModelo = m => {
+  const e = entrada(m) || {}, b = e.ficha || {}, f = G.fichaDe(m) || {};
+  const tanque = f.tanque || b.tanque || 0, reserva = f.reserva || b.reserva || 0;
+  return { existe: !!(e.ficha || (e.fichas || []).length), categoria: b.categoria || "", tanque, reserva, reservaEst: !reserva || (!f.reserva && !!b.reservaEst),
+    detalhes: { ...(b.detalhes || {}), ...(f.detalhes || {}) }, obs: b.obs || "", fonte: f.fonte || "" };
+};
+G.resumoModelo = d => [d.tanque ? "tanque de " + String(d.tanque).replace(".", ",") + " L" : "", d.detalhes["Motor"] ? String(d.detalhes["Motor"]).split(",").pop().trim() : "", d.detalhes["Potência"] || ""].filter(Boolean).join(", ");
 G.silhueta = '<svg viewBox="0 0 160 90" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="30" cy="64" r="18"/><circle cx="130" cy="64" r="18"/><path d="M130 64 114 26M106 22h14M112 30c-4-9-12-10-18-9"/><path d="M30 64l30-6M44 38l6 20" /><path d="M58 36c6-8 22-12 38-8l-4 14H62z" fill="currentColor" fill-opacity=".25"/><path d="M40 36h22" stroke-width="5"/><rect x="62" y="44" width="30" height="18" rx="4"/><path d="M90 64c-14 8-32 6-52-4"/></svg>';
 G.avatar = (m, classe = "") => {
-  const f = S.foto(m.id), c = entrada(m) && entrada(m).fotoCatalogo;
-  const img = f || (c && c.url);
-  return '<span class="avatar ' + classe + '">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + G.silhueta + "</span>";
+  const f = S.foto(m.id), c = entrada(m) && entrada(m).fotoCatalogo, k = G.fotoModelo.slug(m.modelo);
+  const img = f || G.fotoModelo.url(m.modelo) || (c && c.url);
+  return '<span class="avatar ' + classe + '"' + (f ? "" : ' data-m="' + k + '"') + ">" + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" onerror="this.remove()">' : "") + G.silhueta + "</span>";
+};
+/* faixa grande com a foto: a própria do usuário ou a do modelo (que chega sozinha quando há internet) */
+G.fotoHero = m => {
+  const f = S.foto(m.id);
+  if (f) return '<figure class="foto-hero"><img src="' + f + '" alt="Foto da moto"></figure>';
+  const e = G.fotoModelo.registro(m.modelo);
+  return '<figure class="foto-hero" data-m="' + G.fotoModelo.slug(m.modelo) + '"' + (e ? "" : " hidden") + ">" + (e ? G.fotoModelo.figura(e) : "") + "</figure>";
 };
 
 /* ---------- contexto calculado uma vez por desenho ---------- */
@@ -198,24 +214,33 @@ G.telas.hist = c => {
 
 /* ---------- MAIS ---------- */
 function ficha(c) {
-  const { m } = c, f = G.fichaDe(m), url = (entrada(m) || {}).manual, esd = /esd/i.test(m.versao || "");
-  let linhas;
+  const { m } = c, d = G.dadosModelo(m), url = (entrada(m) || {}).manual, esd = /esd/i.test(m.versao || "");
+  let linhas = [];
   if (K.ehBros150(m)) {
     linhas = [["Óleo do motor", "SAE 20W-50 4T"], ["Quantidade na troca", "1,0 litro"], ["Vela", "NGK CPR8EA-9"], ["Pneu dianteiro", "22 psi"], ["Pneu traseiro", "22 psi (29 com garupa)"], ["Folga da corrente", "20 a 30 mm"]];
     if (esd) linhas.push(["Fluido de freio", "DOT 4"]);
-  } else linhas = Object.entries((f && f.detalhes) || {});
-  linhas.unshift(["Tanque", m.tanque ? dec(m.tanque, 0) + " litros" : "não informado"], ["Reserva", m.reserva ? dec(m.reserva, 1) + " litros" : "não informada"]);
+  }
+  const ordem = ["Motor", "Potência", "Torque", "Câmbio", "Peso", "Alimentação", "Pneu dianteiro", "Pneu traseiro", "Freios", "Óleo do motor", "Produção"];
+  const extra = Object.entries(d.detalhes).filter(([k]) => !linhas.some(l => l[0] === k)).sort((x, y) => { const i = ordem.indexOf(x[0]), j = ordem.indexOf(y[0]); return (i < 0 ? 99 : i) - (j < 0 ? 99 : j); });
+  const topo = [];
+  if (d.categoria) topo.push(["Categoria", d.categoria]);
+  topo.push(["Tanque", m.tanque ? dec(m.tanque, m.tanque % 1 ? 1 : 0) + " litros" : "não informado"], ["Reserva", m.reserva ? dec(m.reserva, 1) + " litros" : "não informada"]);
+  linhas = topo.concat(extra, linhas);
   if (m.consumo) linhas.push(["Consumo informado", dec(m.consumo, 1) + " km/l"]);
-  const fonte = K.ehBros150(m) ? '<p class="muted">Dados do <a href="https://www.honda.com.br/pos-venda/motos/sites/customer_service_motos/files/manuais/NXR%20150%20Bros%202010%20MIX.pdf" target="_blank" rel="noopener">manual da NXR150 Bros Mix 2010</a>, da mesma linha flex. A capacidade de 12 litros vem da ficha técnica da moto. Confira a reserva na sua.</p>' :
-    '<p class="muted">' + (f ? 'Ficha parcial: confira no manual. <a href="' + esc(f.fonte) + '" target="_blank" rel="noopener">Fonte consultada</a>.' : "Preencha o que faltar em Editar moto.") + "</p>";
-  const cat = entrada(m) && entrada(m).fotoCatalogo, credito = cat && !S.foto(m.id) ? '<p class="muted">Foto ilustrativa: <a href="' + esc(cat.fonte) + '" target="_blank" rel="noopener">' + esc(cat.autor) + '</a>, <a href="' + esc(cat.licencaUrl) + '" target="_blank" rel="noopener">' + esc(cat.licenca) + "</a>.</p>" : "";
-  return '<dl class="ficha">' + linhas.map(([k, v]) => "<dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd>").join("") + "</dl>" + fonte + credito + (url ? '<p class="muted"><a href="' + esc(url) + '" target="_blank" rel="noopener">Biblioteca de manuais</a></p>' : "");
+  const procurar = '<a href="https://www.google.com/search?q=' + encodeURIComponent(m.modelo + " " + m.ano + " ficha técnica") + '" target="_blank" rel="noopener">Procurar ficha técnica na internet</a>';
+  let nota;
+  if (K.ehBros150(m)) nota = 'Óleo, vela e pneus vêm do <a href="https://www.honda.com.br/pos-venda/motos/sites/customer_service_motos/files/manuais/NXR%20150%20Bros%202010%20MIX.pdf" target="_blank" rel="noopener">manual da NXR150 Bros Mix 2010</a>, da mesma linha flex. A capacidade de 12 litros vem da ficha técnica da moto. A reserva é uma estimativa: confira na sua.';
+  else if (d.existe) nota = "Valores de referência do modelo" + (d.fonte ? ' (<a href="' + esc(d.fonte) + '" target="_blank" rel="noopener">fonte</a>)' : "") + ". Mudam conforme o ano e a versão: confira no manual da sua moto." + (d.obs ? " " + esc(d.obs) : "");
+  else nota = "Este modelo não está no catálogo do app. Preencha o que faltar em Editar moto. " + procurar + ".";
+  const aplicar = d.tanque && (!m.tanque || !m.reserva) ? '<button class="btn pequeno" data-act="aplicarCatalogo" data-id="' + esc(m.id) + '">Usar tanque e reserva do catálogo</button>' : "";
+  return '<dl class="ficha">' + linhas.map(([k, v]) => "<dt>" + esc(k) + "</dt><dd>" + esc(v) + "</dd>").join("") + '</dl><p class="muted">' + nota + "</p>" + aplicar +
+    (url ? '<p class="muted"><a href="' + esc(url) + '" target="_blank" rel="noopener">Biblioteca de manuais</a>' + (d.existe ? " · " + procurar : "") + "</p>" : d.existe ? '<p class="muted">' + procurar + "</p>" : "");
 }
 G.telas.mais = c => {
   const { m, d, docs } = c, tema = S.db.prefs.tema, instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   const ganhos = d.ganhos.filter(x => x.data.startsWith(c.h.slice(0, 7))).reduce((s, x) => s + x.receita - x.despesa, 0);
   return '<div class="titulo-linha"><h1>Mais</h1></div>' +
-    '<section class="secao moto-card"><div class="moto-topo">' + G.avatar(m, "g") + '<div><h2>' + esc(m.modelo) + '</h2><p class="muted">' + esc(m.ano) + (m.versao ? " " + esc(m.versao) : "") + '</p></div></div>' + ficha(c) +
+    '<section class="secao moto-card"><div class="moto-topo">' + G.avatar(m, "g") + '<div><h2>' + esc(m.modelo) + '</h2><p class="muted">' + esc(m.ano) + (m.versao ? " " + esc(m.versao) : "") + '</p></div></div>' + G.fotoHero(m) + ficha(c) +
     '<div class="acoes-linha"><button class="btn pequeno primario" data-act="editarMoto" data-id="' + esc(m.id) + '">Editar moto</button><button class="btn pequeno" data-act="garagem">Minha garagem' + (S.db.motos.length > 1 ? " (" + S.db.motos.length + ")" : "") + "</button></div></section>" +
     secao("Documentos", docs.length ? '<div class="lista">' + docs.map(x => linha({ attrs: 'data-act="abrirDoc" data-id="' + esc(x.id) + '"', esq: '<span class="ponto ' + x.s.nivel + '"></span>', t: esc(x.nome), s: esc(dataBR(x.data)), dir: chip(x.s.nivel, x.s.texto) })).join("") + "</div>" :
       vazio("Guarde o vencimento do licenciamento, IPVA, seguro e CNH. O app avisa quando estiver perto."), '<button class="btn pequeno" data-act="novoDoc">Adicionar</button>') +
