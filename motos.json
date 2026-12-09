@@ -4,11 +4,8 @@
     "manual": "https://www.honda.com.br/pos-venda/motos/manual-e-guia",
     "fichas": [],
     "fotoCatalogo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Honda_Bros_150.jpg",
-      "fonte": "https://commons.wikimedia.org/wiki/File:Honda_Bros_150.jpg",
-      "autor": "Lmportella",
-      "licenca": "CC BY-SA 4.0",
-      "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "url": "imagens/honda/bros150.webp",
+      "local": true
     },
     "ficha": {
       "categoria": "Trail",
@@ -176,6 +173,10 @@
         "Potência": "15,9 cv (gasolina) a 8.000 rpm"
       },
       "tanque": 12
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/xre190.jpg",
+      "local": true
     }
   },
   {
@@ -190,6 +191,10 @@
         "Câmbio": "5 marchas",
         "Potência": "cerca de 25 cv a 7.500 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/xre300.jpg",
+      "local": true
     }
   },
   {
@@ -204,6 +209,10 @@
         "Potência": "24,5 cv (gasolina) a 7.500 rpm"
       },
       "tanque": 14.1
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cb300f.webp",
+      "local": true
     }
   },
   {
@@ -218,6 +227,10 @@
         "Potência": "47 cv a 8.600 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cb500x.webp",
+      "local": true
     }
   },
   {
@@ -232,6 +245,10 @@
         "Potência": "47 cv a 8.600 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/nx500.webp",
+      "local": true
     }
   },
   {
@@ -246,6 +263,10 @@
         "Potência": "95 cv a 12.000 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/cb650r.jpg",
+      "local": true
     }
   },
   {
@@ -261,6 +282,10 @@
         "Potência": "16 cv a 8.500 rpm",
         "Câmbio": "CVT automático"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/pcx.webp",
+      "local": true
     }
   },
   {
@@ -275,6 +300,10 @@
         "Câmbio": "4 marchas, semiautomático",
         "Potência": "9,5 cv a 7.500 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/biz125.webp",
+      "local": true
     }
   },
   {
@@ -290,6 +319,10 @@
       },
       "tanque": 13.8,
       "reserva": 3.7
+    },
+    "fotoCatalogo": {
+      "url": "imagens/honda/tornado300.jpg",
+      "local": true
     }
   },
   {
@@ -305,11 +338,8 @@
       }
     ],
     "fotoCatalogo": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/XTZlander250.JPG",
-      "fonte": "https://commons.wikimedia.org/wiki/File:XTZlander250.JPG",
-      "autor": "Onjacktallcuca",
-      "licenca": "Domínio público",
-      "licencaUrl": "https://commons.wikimedia.org/wiki/File:XTZlander250.JPG"
+      "url": "imagens/yamaha/lander250.webp",
+      "local": true
     },
     "ficha": {
       "categoria": "Trail",
@@ -348,6 +378,10 @@
         "Potência": "48 cv a 6.000 rpm",
         "Câmbio": "5 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/tenere660.webp",
+      "local": true
     }
   },
   {
@@ -363,6 +397,10 @@
         "Torque": "6,9 kgf·m a 6.500 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/tenere700.webp",
+      "local": true
     }
   },
   {
@@ -378,6 +416,10 @@
         "Torque": "3,0 kgf·m a 9.000 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/r3.webp",
+      "local": true
     }
   },
   {
@@ -392,6 +434,10 @@
         "Potência": "18,4 cv a 10.000 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/r15.webp",
+      "local": true
     }
   },
   {
@@ -406,6 +452,10 @@
         "Potência": "118 cv a 14.500 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/r6.webp",
+      "local": true
     }
   },
   {
@@ -420,6 +470,10 @@
         "Potência": "200 cv a 13.500 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/r1.webp",
+      "local": true
     }
   },
   {
@@ -434,6 +488,10 @@
         "Potência": "42 cv a 10.750 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/mt03.webp",
+      "local": true
     }
   },
   {
@@ -449,6 +507,10 @@
         "Torque": "6,9 kgf·m a 6.500 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/mt07.jpg",
+      "local": true
     }
   },
   {
@@ -464,6 +526,10 @@
         "Torque": "9,5 kgf·m a 7.000 rpm",
         "Câmbio": "6 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/mt09.webp",
+      "local": true
     }
   },
   {
@@ -479,6 +545,10 @@
         "Câmbio": "5 marchas",
         "Potência": "cerca de 21 cv a 8.000 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/fazer250.webp",
+      "local": true
     }
   },
   {
@@ -493,6 +563,10 @@
         "Potência": "20,9 cv a 8.000 rpm",
         "Câmbio": "5 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/fz25.webp",
+      "local": true
     }
   },
   {
@@ -506,6 +580,10 @@
         "Câmbio": "5 marchas",
         "Potência": "cerca de 12 cv a 7.500 rpm"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/fz15.webp",
+      "local": true
     }
   },
   {
@@ -518,6 +596,10 @@
         "Motor": "Monocilíndrico, 4 tempos, arrefecido a ar, 149,3 cc",
         "Câmbio": "5 marchas"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/factor150.jpg",
+      "local": true
     }
   },
   {
@@ -532,6 +614,10 @@
         "Potência": "cerca de 12 cv"
       },
       "tanque": 12.4
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/crosser150.webp",
+      "local": true
     }
   },
   {
@@ -546,6 +632,10 @@
         "Potência": "15,4 cv a 8.000 rpm",
         "Câmbio": "CVT automático"
       }
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/nmax.webp",
+      "local": true
     }
   },
   {
@@ -560,6 +650,10 @@
         "Potência": "22,8 cv"
       },
       "tanque": 13.2
+    },
+    "fotoCatalogo": {
+      "url": "imagens/yamaha/xmax.webp",
+      "local": true
     }
   },
   {

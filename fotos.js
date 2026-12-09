@@ -6,7 +6,41 @@ const PREFIXO = "garagem:fotocat:", TENTAR_DEPOIS = 6 * 3600e3, MAX = 720, ESPER
 
 const norm = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 const slug = t => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-const locais = {"honda-nxr-bros-160": "imagens/honda/bros160.webp", "honda-cg-125": "imagens/honda/cg125.jpg", "honda-cg-150": "imagens/honda/cg150.jpg", "honda-cg-160": "imagens/honda/cg160.jpg", "honda-sahara-300": "imagens/honda/sahara300.webp", "yamaha-tenere-250": "imagens/yamaha/tenere250.webp"};
+const locais = {
+  "honda-nxr-bros-150": "imagens/honda/bros150.webp",
+  "honda-nxr-bros-160": "imagens/honda/bros160.webp",
+  "honda-cg-125": "imagens/honda/cg125.jpg",
+  "honda-cg-150": "imagens/honda/cg150.jpg",
+  "honda-cg-160": "imagens/honda/cg160.jpg",
+  "honda-sahara-300": "imagens/honda/sahara300.webp",
+  "honda-xre-190": "imagens/honda/xre190.jpg",
+  "honda-xre-300": "imagens/honda/xre300.jpg",
+  "honda-cb-300f": "imagens/honda/cb300f.webp",
+  "honda-cb-500x": "imagens/honda/cb500x.webp",
+  "honda-nx-500": "imagens/honda/nx500.webp",
+  "honda-cb-650r": "imagens/honda/cb650r.jpg",
+  "honda-pcx": "imagens/honda/pcx.webp",
+  "honda-biz-125": "imagens/honda/biz125.webp",
+  "honda-tornado-300": "imagens/honda/tornado300.jpg",
+  "yamaha-lander-250": "imagens/yamaha/lander250.webp",
+  "yamaha-tenere-250": "imagens/yamaha/tenere250.webp",
+  "yamaha-tenere-660": "imagens/yamaha/tenere660.webp",
+  "yamaha-tenere-700": "imagens/yamaha/tenere700.webp",
+  "yamaha-yzf-r3": "imagens/yamaha/r3.webp",
+  "yamaha-r15": "imagens/yamaha/r15.webp",
+  "yamaha-r6": "imagens/yamaha/r6.webp",
+  "yamaha-r1": "imagens/yamaha/r1.webp",
+  "yamaha-mt-03": "imagens/yamaha/mt03.webp",
+  "yamaha-mt-07": "imagens/yamaha/mt07.jpg",
+  "yamaha-mt-09": "imagens/yamaha/mt09.webp",
+  "yamaha-fazer-250": "imagens/yamaha/fazer250.webp",
+  "yamaha-fz25": "imagens/yamaha/fz25.webp",
+  "yamaha-fz15": "imagens/yamaha/fz15.webp",
+  "yamaha-factor-150": "imagens/yamaha/factor150.jpg",
+  "yamaha-crosser-150": "imagens/yamaha/crosser150.webp",
+  "yamaha-nmax": "imagens/yamaha/nmax.webp",
+  "yamaha-xmax": "imagens/yamaha/xmax.webp"
+};
 const ler = k => { if (locais[k]) return {u: locais[k], remoto: false, local: true}; try { return JSON.parse(localStorage.getItem(PREFIXO + k)); } catch (e) { return null; } };
 const gravar = (k, v) => { try { localStorage.setItem(PREFIXO + k, JSON.stringify(v)); return true; } catch (e) { return false; } };
 
